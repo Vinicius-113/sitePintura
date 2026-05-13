@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Marcos Pintor Profissional</title>
+
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+   <style>
+    body {
+        scroll-behavior: smooth;
+    }
+
+    .hero {
+        background: url('/img/pintura.jpg') center/cover no-repeat;
+        height: 90vh;
+        color: white;
+        display: flex;
+        align-items: center;
+        text-align: center;
+    }
+
+    .overlay {
+        background: rgba(0,0,0,0.7);
+        padding: 50px;
+        width: 100%;
+    }
+
+    h2 {
+        margin-bottom: 20px;
+        font-weight: bold;
+    }
+
+    .card-servico {
+        padding: 20px;
+        border-radius: 10px;
+        transition: 0.3s;
+        box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+
+    .card-servico:hover {
+        transform: scale(1.05);
+    }
+
+    .galeria img {
+        transition: 0.3s;
+        cursor: pointer;
+    }
+
+    .galeria img:hover {
+        transform: scale(1.08);
+    }
+
+    .whatsapp-fixo {
+        position: fixed;
+        bottom: 20px;
+        right: 20px;
+        background: #25D366;
+        color: white;
+        padding: 15px 20px;
+        border-radius: 50px;
+        text-decoration: none;
+        font-weight: bold;
+        box-shadow: 0 0 10px rgba(0,0,0,0.3);
+    }
+
+    .btn-success {
+        padding: 12px 25px;
+        font-weight: bold;
+    }
+</style>
+</head>
+
+<body>
+
+<!-- MENU -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+    <div class="container">
+        <a class="navbar-brand" href="#">Marcos Pintor</a>
+
+        <div>
+            <a class="nav-link d-inline text-white" href="#sobre">Sobre</a>
+            <a class="nav-link d-inline text-white" href="#servicos">Serviços</a>
+            <a class="nav-link d-inline text-white" href="#galeria">Trabalhos</a>
+            <a class="nav-link d-inline text-white" href="#contato">Contato</a>
+        </div>
+    </div>
+</nav>
+
+<!-- HERO -->
+<<div id="carouselExample" class="carousel slide" data-bs-ride="carousel">
+
+    <!-- INDICADORES -->
+    <div class="carousel-indicators">
+        <button type="button" data-bs-target="#carouselExample" data-bs-slide-to="0" class="active"></button>
+        <button type="button" data-bs-target="#carouselExample" data-bs-slide-to="1"></button>
+        <button type="button" data-bs-target="#carouselExample" data-bs-slide-to="2"></button>
+    </div>
+
+    <!-- IMAGENS -->
+    <div class="carousel-inner">
+
+        <div class="carousel-item active">
+            <img src="/img/pintura1.png" class="d-block w-100" style="height:90vh; object-fit:cover;">
+            <div class="carousel-caption">
+                <h1>Pintura Residencial</h1>
+                <p>Acabamento perfeito para sua casa</p>
+                <a href="https://wa.me/5511999999999" class="btn btn-success">Orçamento</a>
+            </div>
+        </div>
+
+        <div class="carousel-item">
+            <img src="/img/pintura2.png" class="d-block w-100" style="height:90vh; object-fit:cover;">
+            <div class="carousel-caption">
+                <h1>Pintura Comercial</h1>
+                <p>Valorização do seu negócio</p>
+                <a href="https://wa.me/5511999999999" class="btn btn-success">Orçamento</a>
+            </div>
+        </div>
+
+        <div class="carousel-item">
+            <img src="/img/pintura3.jpg" class="d-block w-100" style="height:90vh; object-fit:cover;">
+            <div class="carousel-caption">
+                <h1>Textura e Grafiato</h1>
+                <p>Acabamentos modernos e sofisticados</p>
+                <a href="https://wa.me/5511999999999" class="btn btn-success">Orçamento</a>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- BOTÕES -->
+    <button class="carousel-control-prev" type="button" data-bs-target="#carouselExample" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon"></span>
+    </button>
+
+    <button class="carousel-control-next" type="button" data-bs-target="#carouselExample" data-bs-slide="next">
+        <span class="carousel-control-next-icon"></span>
+    </button>
+
+</div>
+
+<!-- GALERIA -->
+<section id="galeria" class="container mt-5">
+    <h2>Meus Trabalhos</h2>
+
+    <div class="row galeria">
+        <div class="col-md-4">
+            <img src="/img/trabalho1.png" class="img-fluid rounded mb-3">
+        </div>
+        <div class="col-md-4">
+            <img src="/img/trabalho2.png" class="img-fluid rounded mb-3">
+        </div>
+        <div class="col-md-4">
+            <img src="/img/trabalho3.png" class="img-fluid rounded mb-3">
+        </div>
+    </div>
+</section>
+
+<!-- DEPOIMENTOS -->
+<section class="container mt-5">
+    <h2 class="text-center">O que dizem meus clientes</h2>
+
+    <div class="row mt-4">
+        <div class="col-md-6">
+            <div class="card p-3">
+                <p>"Serviço impecável, super recomendo!"</p>
+                <strong>– João Silva</strong>
+            </div>
+        </div>
+
+        <div class="col-md-6">
+            <div class="card p-3">
+                <p>"Muito profissional e pontual."</p>
+                <strong>– Maria Oliveira</strong>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- CONTATO -->
+<section id="contato" class="container mt-5 text-center">
+    <h2>Fale Comigo</h2>
+    <p>Clique no botão abaixo para pedir orçamento:</p>
+
+    <a href="https://wa.me/5561999999999?text=Olá,%20quero%20um%20orçamento%20de%20pintura"class="btn btn-success btn-lg">
+        WhatsApp
+    </a>
+</section>
+
+<!-- RODAPÉ -->
+<footer class="bg-dark text-white text-center p-3 mt-5">
+    © 2026 - Marcos Pintor | Todos os direitos reservados
+</footer>
+
+<!-- BOTÃO WHATSAPP FIXO -->
+<a href="https://wa.me/5561999999999?text=Olá,%20quero%20um%20orçamento%20de%20pintura" class="whatsapp-fixo">
+    WhatsApp
+</a>
+
+</body>
+</html>
